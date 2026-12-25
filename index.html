@@ -1,132 +1,389 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
-  <meta name="referrer" content="no-referrer">
-  <title>AJIO Landing Mock</title>
-  <link rel="stylesheet" href="index.css" />
-</head>
-<body>
-  <!-- Top browser bar is ignored; start from site header -->
-
-  <!-- Header -->
-  <header class="top-header">
-    <div class="logo">AJIO</div>
-
-    <nav class="main-nav">
-      <a href="#">MEN</a>
-      <a href="#">WOMEN</a>
-      <a href="#">KIDS</a>
-      <a href="#">BEAUTY</a>
-      <a href="#">HOME &amp; KITCHEN</a>
-    </nav>
-
-    <div class="right-header">
-      <a href="#" class="text-link">Sign In / Join AJIO</a>
-      <a href="#" class="text-link">Customer Care</a>
-
-      <button class="ajio-luxe-btn">Visit AJIOLUXE</button>
-
-      <div class="search-box">
-        <input type="text" placeholder="Search AJIO" />
-        <span class="search-icon">🔍</span>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#102b24" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Rishabh Pal · Full-stack development &amp; analytics</title>
+    <meta
+      name="description"
+      content="Explore Rishabh Pal’s student tools and analytics projects. Try StudySync, compare supplier performance, or browse the code behind CampusConnect."
+    />
+    <meta property="og:title" content="Rishabh Pal — Selected projects" />
+    <meta
+      property="og:description"
+      content="Student tools, clear dashboards and the code behind them. Try the StudySync planner in your browser."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://rishabh7565.github.io/preview.png"
+    />
+    <meta property="og:url" content="https://rishabh7565.github.io/" />
+    <link rel="canonical" href="https://rishabh7565.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="mark.svg" />
+    <link
+      rel="preload"
+      href="fonts/space-grotesk.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="index.css" />
+    <script defer src="index.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#work">Skip to projects</a>
+    <header>
+      <div class="wrap">
+        <a class="brand" href="#top"
+          ><img src="mark.svg" alt="" width="35" height="35" /> Rishabh Pal</a
+        >
+        <nav aria-label="Main">
+          <a href="#work">Work</a><a href="#about">About</a
+          ><a class="contact" href="#contact"
+            >Contact
+            <span aria-hidden="true"
+              ><svg
+                width="16"
+                height="16"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 15 15 5M5 5h10v10" /></svg></span
+          ></a>
+        </nav>
       </div>
-
-      <div class="icons">
-        <span>♡</span>
-        <span>🛒</span>
-      </div>
-    </div>
-  </header>
-
-  <!-- Main banner -->
-  <section class="hero">
-    <div class="hero-content">
-      <div class="hero-left">
-        <!-- Replace with real images if you want -->
-        <div class="model-card"></div>
-        <div class="model-card"></div>
-        <div class="model-card"></div>
-      </div>
-
-      <div class="hero-right">
-        <p class="hero-tag">NEW &amp; NOW</p>
-        <p class="hero-offer">MIN. 30% OFF*</p>
-        <button class="shop-btn">SHOP NOW</button>
-      </div>
-    </div>
-
-    <div class="brand-strip">
-      <span>NIKE</span>
-      <span>LEVI'S</span>
-      <span>U.S. POLO ASSN.</span>
-      <span>ADIDAS</span>
-      <span>PUMA</span>
-      <span>TOMMY HILFIGER</span>
-      <span>FABINDIA</span>
-      <span>NEW BALANCE</span>
-      <span>NIKE</span>
-      <span>LEVI'S</span>
-    </div>
-
-    <div class="slider-dots">
-      <span class="dot active"></span>
-      <span class="dot"></span>
-      <span class="dot"></span>
-      <span class="dot"></span>
-      <span class="dot"></span>
-      <span class="dot"></span>
-      <span class="dot"></span>
-      <span class="dot"></span>
-    </div>
-  </section>
-  <section class="icici-banner">
-    <div class="icici-inner">
-      <div class="icici-left">
-        <span class="icici-logo"></span>
-        <span class="icici-text-main">ICICI Bank</span>
-      </div>
-
-      <div class="icici-right">
-        <p class="icici-offer">Up to 10% off*</p>
-        <p class="icici-sub">on Credit Cards.</p>
-        <button class="icici-btn">CLICK TO KNOW MORE &gt;</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- NEW USER PERKS BANNER -->
-  <section class="perks-banner">
-    <div class="perks-inner">
-      <!-- heading -->
-      <h2 class="perks-heading">New User Perks, Unlocked</h2>
-
-      <!-- coupon strip -->
-      <div class="coupon-strip">
-        <!-- left: white -->
-        <div class="coupon-left">
-          <span class="flat-text">FLAT</span>
-          <span class="percent">30%</span>
-          <span class="off">OFF*</span>
+    </header>
+    <main>
+      <section class="hero" aria-label="Introduction">
+        <div class="wrap">
+          <div class="intro">
+            <div class="eyebrow">
+              <i></i> Full-stack developer &amp; data analyst
+            </div>
+            <h1>Rishabh Pal<span>.</span></h1>
+            <p>
+              I build tools for students and dashboards that make messy data
+              easier to understand.
+            </p>
+            <div class="actions">
+              <a class="button" href="#work">Explore projects <span>↓</span></a>
+              <a class="github" href="https://github.com/rishabh7565"
+                ><svg
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.17c-3.23.7-3.91-1.38-3.91-1.38-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.37.96.11-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.48.12-3.07 0 0 .98-.31 3.19 1.19a11.06 11.06 0 0 1 5.82 0c2.21-1.5 3.19-1.19 3.19-1.19.64 1.59.24 2.77.12 3.07.75.81 1.2 1.84 1.2 3.11 0 4.46-2.72 5.43-5.31 5.72.42.37.79 1.07.79 2.16v3.2c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"
+                  />
+                </svg>
+                GitHub
+                <span aria-hidden="true"
+                  ><svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 15 15 5M5 5h10v10" /></svg></span
+              ></a>
+            </div>
+          </div>
+          <img
+            class="layers"
+            width="510"
+            height="444"
+            src="layers.svg"
+            alt="An exploded view of an application’s interface, API and data layers"
+          />
         </div>
-
-        <!-- divider notch -->
-        <div class="coupon-divider"></div>
-
-        <!-- right: black -->
-        <div class="coupon-right">
-          <span class="use-code">USE CODE:</span>
-          <div class="code-box">NEW30</div>
+      </section>
+      <section id="work" class="wrap section">
+        <div class="workhead">
+          <h2>Selected work<span>.</span></h2>
+          <div class="filters" aria-label="Filter projects" role="group" hidden>
+            <button data-type="all" aria-pressed="true">All</button>
+            <button data-type="web" aria-pressed="false">Web apps</button>
+            <button data-type="data" aria-pressed="false">Analytics</button>
+          </div>
+        </div>
+        <div class="grid">
+          <article class="wide" data-area="web">
+            <div class="copy">
+              <div class="tag">01 &nbsp; / &nbsp; Study planner</div>
+              <h3>StudySync</h3>
+              <p>
+                What should I study first? StudySync weighs deadlines, exam
+                dates and unfinished topics, then fits focused sessions into a
+                weekly schedule.
+              </p>
+              <ul>
+                <li>React</li>
+                <li>Express</li>
+                <li>MongoDB</li>
+                <li>Node.js</li>
+              </ul>
+              <div class="links">
+                <a class="button" href="studysync/"
+                  >Try the demo
+                  <span aria-hidden="true"
+                    ><svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 15 15 5M5 5h10v10" /></svg></span
+                ></a>
+              </div>
+              <small>Sample data · Saved in this browser · No sign-in</small>
+            </div>
+            <a
+              class="preview"
+              href="studysync/"
+              aria-label="Open the interactive StudySync demo"
+              ><img
+                src="preview.png"
+                alt="StudySync’s sample dashboard with a weekly activity chart and priority scores"
+                width="1360"
+                height="850"
+            /></a>
+          </article>
+          <article data-area="data">
+            <div
+              class="chart"
+              role="img"
+              aria-label="On-time, in-full delivery rates for five suppliers, ranging from 50.57 to 93.10 percent"
+            >
+              <div class="plot">
+                <strong>On-time, in-full</strong><span>435 orders due</span>
+                <div>Apex</div>
+                <meter value="93.10" max="100"></meter><b>93.10%</b>
+                <div>Nova</div>
+                <meter value="80.46" max="100"></meter><b>80.46%</b>
+                <div>Meridian</div>
+                <meter value="68.97" max="100"></meter><b>68.97%</b>
+                <div>Crestline</div>
+                <meter value="62.07" max="100"></meter><b>62.07%</b>
+                <div>Zenith</div>
+                <meter value="50.57" max="100"></meter><b>50.57%</b>
+              </div>
+            </div>
+            <div class="copy">
+              <div class="tag">02 &nbsp; / &nbsp; Operations analytics</div>
+              <h3>Supplier scorecard</h3>
+              <p>
+                A delivery can arrive on time and still be short. I compared
+                five suppliers by timing, fill rate and partial shipments to
+                show where orders fell short.
+              </p>
+              <ul>
+                <li>Python</li>
+                <li>Oracle SQL</li>
+                <li>Power BI</li>
+              </ul>
+              <a class="out" href="https://github.com/rishabh7565/HCL-PROJECT"
+                >Explore the analysis
+                <span aria-hidden="true"
+                  ><svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 15 15 5M5 5h10v10" /></svg></span
+              ></a>
+            </div>
+          </article>
+          <article data-area="web">
+            <div class="tickets" aria-hidden="true">
+              <div class="ticket">
+                <div class="stub">CC</div>
+                <div>
+                  <small>CampusConnect</small><strong>Club meet</strong>
+                  <div class="barcode"></div>
+                </div>
+                <div class="serial">ADMIT ONE</div>
+              </div>
+            </div>
+            <div class="copy">
+              <div class="tag">03 &nbsp; / &nbsp; Event management</div>
+              <h3>CampusConnect</h3>
+              <p>
+                Students can find club events and register once. Organizers can
+                manage events and catch duplicate registrations by email.
+              </p>
+              <ul>
+                <li>JavaScript</li>
+                <li>Express</li>
+                <li>Node.js</li>
+              </ul>
+              <a class="out" href="https://github.com/rishabh7565/CampusConnect"
+                >View source
+                <span aria-hidden="true"
+                  ><svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 15 15 5M5 5h10v10" /></svg></span
+              ></a>
+            </div>
+          </article>
+          <article data-area="data" class="compact">
+            <div class="copy">
+              <div class="tag">04 &nbsp; / &nbsp; Education analytics</div>
+              <h3>Student performance</h3>
+              <p>
+                A Streamlit dashboard for exploring how attendance and marks
+                vary by department and semester across 500 synthetic student
+                records.
+              </p>
+              <a
+                class="out"
+                href="https://github.com/rishabh7565/student-performance-dashboard"
+                >View Python project
+                <span aria-hidden="true"
+                  ><svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 15 15 5M5 5h10v10" /></svg></span
+              ></a>
+            </div>
+            <div class="bars" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+          </article>
+        </div>
+        <span id="results" class="sr" role="status"></span>
+      </section>
+      <section id="about" class="wrap section">
+        <div>
+          <div class="tag">About me</div>
+          <h2>Code, data <br />and design<span>.</span></h2>
+        </div>
+        <div class="bio">
+          <p>
+            I study computer science at ABES Engineering College and take online
+            courses at IIT Guwahati. I also work on graphics with ACES, the
+            college media club.
+          </p>
+          <p>
+            My projects start with questions I run into at college. How do I
+            catch up on a backlog? How can a club keep track of event
+            registrations? I like working through both the logic and the
+            interface.
+          </p>
+          <div class="links">
+            <a class="out" href="https://www.codechef.com/users/each_stork_74"
+              >CodeChef
+              <span aria-hidden="true"
+                ><svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 20 20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 15 15 5M5 5h10v10" /></svg></span></a
+            ><a class="out" href="ajio/"
+              >Early CSS work
+              <span aria-hidden="true"
+                ><svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 20 20"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 15 15 5M5 5h10v10" /></svg></span
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="eyebrow"><i></i> Get in touch</div>
+        <h2>Let’s build together<span>.</span></h2>
+        <div class="links">
+          <a class="button" href="https://www.linkedin.com/in/rishabhpal-tech/"
+            >Connect on LinkedIn
+            <span aria-hidden="true"
+              ><svg
+                width="16"
+                height="16"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 15 15 5M5 5h10v10" /></svg></span></a
+          ><a class="github" href="https://github.com/rishabh7565"
+            >GitHub
+            <span aria-hidden="true"
+              ><svg
+                width="16"
+                height="16"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 15 15 5M5 5h10v10" /></svg></span
+          ></a>
+        </div>
+        <div class="bottom">
+          <span>© 2026 Rishabh Pal</span><a href="#top">Back to top ↑</a>
         </div>
       </div>
-
-      <!-- bottom text -->
-      <p class="extra-text">
-        + ZERO Delivery Fee on your First Order
-      </p>
-    </div>
-  </section>
-  
-</body>
+    </footer>
+  </body>
 </html>

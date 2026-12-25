@@ -1,0 +1,45 @@
+<svg viewBox="0 0 510 444" xmlns="http://www.w3.org/2000/svg" fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <defs>
+  <pattern id="mesh" width="38" height="22" patternUnits="userSpaceOnUse">
+    <path d="M0 0 38 22M38 0 0 22" stroke="#94d8ad" opacity=".22" stroke-width=".65"/>
+  </pattern>
+  <radialGradient id="fade"><stop stop-color="white"/><stop offset=".64" stop-color="white" stop-opacity=".8"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+  <mask id="edge"><ellipse cx="255" cy="222" rx="256" ry="218" fill="url(#fade)"/></mask>
+  <linearGradient id="top" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#eaffb8"/><stop offset="1" stop-color="#bbf960"/></linearGradient>
+  <linearGradient id="mid" x1=".1" y1="0" x2="1" y2="1"><stop stop-color="#41947f"/><stop offset="1" stop-color="#125342"/></linearGradient>
+  <path id="surface" d="M101 128 242 48Q255 41 268 48L409 128Q426 138 409 148L268 228Q255 235 242 228L101 148Q84 138 101 128Z"/>
+  <path id="rim" d="M92.5 138V157Q92.5 163 101 168L242 248Q255 255 268 248L409 168Q417.5 163 417.5 157V138L255 211Z"/>
+  <path id="plus" d="M-6 0H6M0-6V6" stroke="#d2ff82" stroke-width="1.6"/>
+  <g id="led" fill="#caff78"><circle r="2.4"/><circle cx="9" cy="5" r="2.4"/><circle cx="18" cy="10" r="2.4"/></g>
+ </defs>
+ <rect width="510" height="444" fill="url(#mesh)" mask="url(#edge)"/>
+ <g stroke="#b9eaa8" stroke-width="1" opacity=".75" stroke-dasharray="3 6">
+  <path d="M101 128v216M409 128v216M255 228v188M255 20v68"/>
+  <path d="M27 244 467 0M34 392 472 148M52 102 492 346M30 214 430 438"/>
+ </g>
+ <g transform="translate(0 162)">
+  <use href="#rim" fill="#0c201c" stroke="#8cbc99"/>
+  <use href="#surface" fill="#122f28" stroke="#9ed4af" stroke-width="1.4"/>
+  <path d="m138 137 117 68 117-68" stroke="#477d66"/>
+  <use href="#led" x="123" y="172"/>
+  <path d="m304 217 80-45" stroke="#a1d0b0" stroke-width="2"/>
+ </g>
+ <g transform="translate(0 85)">
+  <use href="#rim" fill="#163d32" stroke="#89d2af"/>
+  <path fill="#28644f" d="M93 140v17q0 6 8 11l141 80 13 4v-23z"/>
+  <use href="#surface" fill="url(#mid)" stroke="#98edc7" stroke-width="1.5"/>
+  <path d="M127 144 255 216 385 144M145 142 255 203 364 142M167 141 255 190 345 141" stroke="#73c8a1"/>
+  <use href="#led" x="123" y="172"/>
+  <path d="m304 217 80-45" stroke="#72b799" stroke-width="2"/>
+ </g>
+ <use href="#rim" fill="#769d44" stroke="#daff99" stroke-width="1.5"/>
+ <path d="M93 138v19q0 6 8 11l141 80 13 4v-21z" fill="#a8de59"/>
+ <use href="#surface" fill="url(#top)" stroke="#edffce" stroke-width="1.4"/>
+ <g transform="matrix(1 .565 -1 .565 255 138)" stroke="#102e26" stroke-width="10">
+  <path d="M-28-21-51 0-28 21M28-21 51 0 28 21M10-34-10 34"/>
+ </g>
+ <g stroke="#38592a" stroke-width="2"><path d="m121 170 32 18m8 5 10 6"/><path d="m345 194 38-21"/></g>
+ <g stroke="#caff78"><path d="M144 100 96 72H47M381 280l41 23h43M130 323l-48 29H44"/><circle cx="144" cy="100" r="4" fill="#16372a"/><circle cx="381" cy="280" r="4" fill="#caff78"/><circle cx="130" cy="323" r="4" fill="#caff78"/></g>
+ <g fill="#dcf6d7" font-family="monospace" font-size="11.5" letter-spacing="1.4"><text x="48" y="62">UI</text><text x="437" y="294">API</text><text x="44" y="370">DATA</text></g>
+ <use href="#plus" x="403" y="66"/><use href="#plus" x="73" y="257"/><use href="#plus" x="365" y="369"/>
+</svg>
