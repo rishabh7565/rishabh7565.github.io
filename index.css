@@ -761,3 +761,7 @@ footer h2 {
   display: inline-block;
   vertical-align: middle;
 }
+
+.launch {display:table;padding:12px 16px;border-radius:9px;background:#143f34;color:white;font-weight:600;margin:16px 0;text-decoration:none}
+.launch:hover,.launch:focus-visible{background:#225f51}
+@media(max-width:600px){.filters button,.out,.github{min-height:44px}.copy{min-width:0}}

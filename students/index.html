@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'">
+<title>Student performance | Rishabh Pal</title><meta name="description" content="Filter 500 synthetic records by department and semester. A student is flagged for support when at least two of four study indicators fall below their thresholds.">
+<link rel="canonical" href="https://rishabh7565.github.io/students/"><link rel="stylesheet" href="../examples.css"></head>
+<body><main><nav><a href="../#work">← All projects</a><a href="https://github.com/rishabh7565/student-performance-dashboard">View source ↗</a></nav>
+<header><small>RISHABH PAL &nbsp; / &nbsp; INTERACTIVE DEMO</small><h1>Student performance</h1><p>Filter 500 synthetic records by department and semester. A student is flagged for support when at least two of four study indicators fall below their thresholds.</p></header>
+<section><label>Department<select id="department"></select></label><label>Semester<select id="semester"></select></label><button id="reset">Reset filters</button></section><div class="cards" id="metrics" aria-live="polite"></div><article><h2>Grade distribution</h2><div id="grades"></div></article><details><summary>How are these numbers calculated?</summary><p>Overall marks combine 30% internal, 10% assignment and 60% exam marks. A score of 40 passes. Support indicators are attendance below 75%, current or previous marks below 50, and study time under two hours per day. These are descriptive rules for synthetic data.</p></details><noscript>Enable JavaScript to try the interactive demo.</noscript></main>
+<script src="sample.js"></script><script src="demo.js"></script></body></html>
