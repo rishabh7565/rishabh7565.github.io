@@ -1,0 +1,121 @@
+/* V4.3: porcelain, ink, and refined cobalt — original editorial palette. */
+:root{color-scheme:light;--bg:#f7f7f4;--surface:#ffffff;--surface-raised:#edf2f5;--ink:#152d42;--muted:#4c6274;--dim:#607488;--accent:#245ca6;--accent-rgb:36,92,166;--line:#d3dce3;--softline:#dce3e8}
+body{background:radial-gradient(ellipse at 85% 12%,#e2edfa 0%,transparent 32%),var(--bg)}
+body:before{display:none}
+.site-header{background:rgba(247,247,244,.94);border-color:#d5dfe7}
+.hero:before{background:repeating-linear-gradient(90deg,transparent 0 79px,#7291b30c 80px 81px),repeating-linear-gradient(0deg,transparent 0 79px,#7291b30c 80px 81px);mask-image:linear-gradient(90deg,transparent 12%,#000 65%,transparent)}
+.hero-title>span:first-child{color:var(--ink);text-shadow:none}
+.hero-title>span+span{color:#245ca6;background:linear-gradient(100deg,#204c87 0%,#3978bf 100%);background-clip:text;-webkit-background-clip:text}
+.hero-subtitle{color:#233f55}
+.kicker:before{box-shadow:none}
+.btn-primary,.project-links .btn-primary{background:#245ca6;border-color:#245ca6;color:#fff;box-shadow:0 8px 20px #245ca61c}
+.btn-primary:hover,.project-links .btn-primary:hover{background:#19467f;border-color:#19467f;color:#fff;box-shadow:0 8px 22px #245ca62e}
+.btn-outline{border-color:#aebdca;color:var(--ink)}
+.filters [aria-pressed=true]{color:#fff}
+.skip{color:#fff}
+::selection{color:#fff;background:#245ca6}
+/* Keep a focused cinematic window, not a dark atmosphere across the whole page. */
+.hero-visual{--accent:#9ad4ff;--accent-rgb:154,212,255;background:radial-gradient(ellipse at 52% 44%,#365a78 0%,#254361 32%,#172e48 71%,#14283e 100%);border-color:#7f9bb6;box-shadow:0 28px 70px #234b772b,inset 0 0 30px #b0d7ff12}
+.hero-visual:after{background:radial-gradient(ellipse at 24% 0%,#c6e5ff20,transparent 50%),radial-gradient(ellipse at 95% 100%,#79b6df1a,transparent 45%)}
+.hero-visual:before{opacity:.6}
+.hero-visual .visual-label,.hero-visual .visual-footer,.core-mode-note{color:#c6dded}
+.core-static b{background:radial-gradient(circle,#e2f6ff,#7aa5cd 25%,#335f85 55%,transparent 72%);box-shadow:0 0 40px #97d5ff40}
+.core-modes{background:#10283dcd;border-color:#6687a4;box-shadow:none}
+.core-modes button{color:#d7eaf7}
+.core-modes button[aria-pressed=true]{background:#c0e3fa;color:#173754;box-shadow:none}
+.core-modes button:hover{border-color:#bddcf5}
+.project-card{background:#fff;border-color:#d4dfe6;box-shadow:0 12px 30px #1c3e5810}
+.project-card:hover{background:#fff;border-color:#91add0;box-shadow:0 18px 40px #1c3e581a}
+.project-card:before{background:radial-gradient(ellipse at var(--mx,50%) var(--my,50%),#3777bd0a,transparent 58%)}
+.project-copy .kicker{color:#245ca6}
+.project-media{border-color:#d4dfe6;--accent:#add8f4;--accent-rgb:173,216,244;--ink:#f5fbff;--muted:#c4d9e8}
+.media-top{color:#f1f7fa}.media-top span{background:#203948e6;padding:.25rem .45rem;border-radius:4px}.media-top span:last-child{color:#e2f2ff}
+.media-study{background:radial-gradient(ellipse at 55% 50%,#607f87,transparent 90%),#2f5057}
+.media-supplier{background:radial-gradient(ellipse at 58% 24%,#55766d,transparent 85%),#34534f}
+.media-campus{background:radial-gradient(ellipse at 22% 10%,#82958b,transparent 85%),#4b6e68}
+.media-student{background:radial-gradient(ellipse at 52% 25%,#547da2,transparent 80%),#2a4d6a}
+.plot{background:#233f40;border-color:#95b8b8;color:#e1f2ee}
+.plot .plot-row b,.metric span{color:#d6ebe4}
+.plot meter::-webkit-meter-bar{background:#456862}
+.plot meter::-webkit-meter-optimum-value{background:#a8d8ca}
+.plot meter::-moz-meter-bar{background:#a8d8ca}
+.metric strong{color:#a8d8ca}
+.ticket{background:#f9f4e8;color:#263e48}
+.student-display{background:#193b55;border-color:#6e9bb7}
+.mini-bars>i:nth-child(2n){background:linear-gradient(180deg,#c4e4dc,#77b4a7)}
+.tags>*,.tag{background:#f1f5f9;border-color:#d5e0e9;color:#3f5d77}
+.atlas{background:#eaf0f3;border-color:#d5e0e9}
+.atlas-grid{border-radius:14px;overflow:hidden}
+.skill-card{background:#fff}
+.skill-card:hover{background:#f5f9fd}
+.skill-card .skill-icon{border-color:#b8cde2;background:#edf4fb}
+.lab-section{background:linear-gradient(130deg,#eaf1f6,#f6f7f5 68%);border-color:#d5e0e9}
+.terminal{--accent:#a8ddf2;--ink:#f4f8fc;--muted:#c0d9ed;--line:#416078;background:#183243;border-color:#54758a;box-shadow:0 15px 35px #20435d1c;color:var(--ink)}
+.terminal-head{background:#294b60;color:#e2edf5}
+.terminal-dots,.terminal-command,.terminal form label{color:#a8ddf2}
+.terminal #terminal-output{color:#d5e4ef}
+.terminal form{border-color:#4b6f83}
+.terminal input{background:#122b3c;color:#fff;border-color:#7092a5}
+.terminal input::placeholder{color:#aac4d3}
+.terminal-presets button{border-color:#638396;color:#d6e7f2}
+.github-panel{background:#fff;border-color:#cfdce6;box-shadow:0 15px 35px #20435d10}
+.github-panel-head .kicker,.github-panel-head a{color:#245ca6}
+.github-metrics div,#gh-recent a{background:#edf4f9;border-color:#d7e3ee}
+.github-metrics strong{color:#245ca6}
+.github-metrics span,#gh-recent a span,#gh-status{color:#4c6274}
+#gh-recent a:hover{background:#e0ecf5}
+#gh-refresh{color:#245ca6;border-color:#a6bed3}
+#gh-refresh:hover{background:#edf4f9;border-color:#245ca6}
+.contact{--ink:#f7fafc;--muted:#c9dce7;--accent:#b7ddfa;--accent-rgb:183,221,250;--line:#56768d;background:radial-gradient(ellipse at 75% 55%,#355b75,transparent 78%),#19374e;color:var(--ink)}
+.contact .btn-primary{background:#c2e0f6;color:#18374e;border-color:#c2e0f6}
+.contact .btn-primary:hover{background:#e0edf8;color:#18374e}
+.contact .btn-outline{border-color:#93b1c5;color:#e9f3fc}
+#command-dialog{background:#fff;color:var(--ink);border-color:#c7d7e4;box-shadow:0 28px 80px #18375255}
+#command-dialog input{background:#f3f6f9;color:var(--ink)}
+.command-list a:hover,.command-list a:focus-visible{background:#edf4f9;color:#245ca6;border-color:#bdd0e4}
+
+/* V4.4: blue-hour graphite — dark editorial canvas, restrained metal-blue light. */
+:root{color-scheme:dark;--bg:#11161d;--surface:#1b2430;--surface-raised:#232e3b;--ink:#f2f4f6;--muted:#b7c4d1;--dim:#9aabbb;--accent:#a2c9ef;--accent-rgb:162,201,239;--line:#394857;--softline:#303b48}
+body{background:radial-gradient(ellipse 52% 26% at 88% 4%,#253c50 0%,transparent 82%),radial-gradient(ellipse 46% 24% at 4% 34%,#1b2935 0%,transparent 80%),#11161d}
+.site-header{background:rgba(17,22,29,.93);border-color:#354251}
+.hero:before{background:repeating-linear-gradient(90deg,transparent 0 79px,#b9d1e50b 80px 81px),repeating-linear-gradient(0deg,transparent 0 79px,#b9d1e50b 80px 81px)}
+.hero-title>span:first-child{color:#f2f4f6;text-shadow:0 4px 28px #07111b44}
+.hero-title>span+span{color:#a2c9ef;background:linear-gradient(100deg,#d4dfea 0%,#a4c8e9 48%,#7dabc9 100%);background-clip:text;-webkit-background-clip:text}
+.hero-subtitle{color:#dfe8ef}
+.kicker:before{background:#a2c9ef}
+.btn-primary,.project-links .btn-primary{background:#a3c8e6;border-color:#a3c8e6;color:#112537;box-shadow:0 7px 24px #070e172d}
+.btn-primary:hover,.project-links .btn-primary:hover{background:#c7e0f2;border-color:#c7e0f2;color:#112537}
+.btn-outline{border-color:#687e90;color:#f2f4f6}
+.filters [aria-pressed=true],.skip{color:#172637}
+::selection{background:#a3c8e6;color:#112537}
+.hero-visual{background:radial-gradient(ellipse at 50% 44%,#3c5468 0%,#263c50 33%,#172a3c 70%,#142231 100%);border-color:#68859e;box-shadow:0 28px 72px #060a1055,0 0 36px #87b9eb12,inset 0 0 30px #b8deff0d}
+.hero-visual:after{background:radial-gradient(ellipse at 24% 0%,#c6e5ff14,transparent 50%),radial-gradient(ellipse at 95% 100%,#79b6df12,transparent 45%)}
+.project-card{background:linear-gradient(145deg,#202b37,#19212b);border-color:#3b4a59;box-shadow:0 14px 32px #060b102c}
+.project-card:hover{background:linear-gradient(145deg,#263443,#1d2732);border-color:#718fa7;box-shadow:0 18px 42px #050a103f}
+.project-card:before{background:radial-gradient(ellipse at var(--mx,50%) var(--my,50%),#a2c9ef0d,transparent 58%)}
+.project-copy .kicker{color:#a2c9ef}
+.project-media{border-color:#465b6a}
+.media-study{background:radial-gradient(ellipse at 55% 50%,#506d76,transparent 90%),#2a424b}
+.media-supplier{background:radial-gradient(ellipse at 58% 24%,#44645f,transparent 85%),#2a4948}
+.media-campus{background:radial-gradient(ellipse at 22% 10%,#627d75,transparent 85%),#385751}
+.media-student{background:radial-gradient(ellipse at 52% 25%,#456989,transparent 80%),#243f55}
+.tags>*,.tag{background:#253240;border-color:#425466;color:#c7d5e1}
+.atlas{background:#171f29;border-color:#364554}
+.skill-card{background:#1c2732}
+.skill-card:hover{background:#273746}
+.skill-card .skill-icon{border-color:#50708c;background:#253746}
+.lab-section{background:linear-gradient(130deg,#1a2834,#151c25 68%);border-color:#364554}
+.terminal{background:#142632;border-color:#426274;box-shadow:0 14px 35px #07111b30}
+.terminal-head{background:#263e4c}
+.github-panel{background:#1c2834;border-color:#415567;box-shadow:0 14px 35px #07111b30}
+.github-panel-head .kicker,.github-panel-head a{color:#a2c9ef}
+.github-metrics div,#gh-recent a{background:#273847;border-color:#4b6377}
+.github-metrics strong{color:#c7e3f7}
+.github-metrics span,#gh-recent a span,#gh-status{color:#b7c4d1}
+#gh-recent a:hover{background:#32475a}
+#gh-refresh{color:#b4d4ef;border-color:#6d8ca5}
+#gh-refresh:hover{background:#314658;border-color:#99bad2}
+.contact{--ink:#f2f4f6;--muted:#c3d1de;--accent:#a2c9ef;--accent-rgb:162,201,239;--line:#43596a;background:radial-gradient(ellipse at 75% 55%,#2c4357,transparent 78%),#152331}
+#command-dialog{background:#1d2935;color:var(--ink);border-color:#546b7c;box-shadow:0 28px 80px #050a1077}
+#command-dialog input{background:#14212d;color:var(--ink)}
+.command-list a:hover,.command-list a:focus-visible{background:#31485b;color:#d5e8f7;border-color:#668aa2}
