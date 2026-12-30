@@ -1,411 +1,97 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#102b24" />
-    <meta name="referrer" content="no-referrer" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
-    />
-    <title>Rishabh Pal · Full-stack development &amp; analytics</title>
-    <meta
-      name="description"
-      content="Explore Rishabh Pal’s student tools and analytics projects. Try StudySync, compare supplier performance, or try a CampusConnect event registration."
-    />
-    <meta property="og:title" content="Rishabh Pal — Selected projects" />
-    <meta
-      property="og:description"
-      content="Student tools, clear dashboards and the code behind them. Try the StudySync planner in your browser."
-    />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta property="og:type" content="website" />
-    <meta
-      property="og:image"
-      content="https://rishabh7565.github.io/preview.png"
-    />
-    <meta property="og:url" content="https://rishabh7565.github.io/" />
-    <link rel="canonical" href="https://rishabh7565.github.io/" />
-    <link rel="icon" type="image/svg+xml" href="mark.svg" />
-    <link
-      rel="preload"
-      href="fonts/space-grotesk.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
-    <link rel="stylesheet" href="index.css" />
-    <script defer src="index.js"></script>
-  </head>
-  <body id="top">
-    <a class="skip" href="#work">Skip to projects</a>
-    <header>
-      <div class="wrap">
-        <a class="brand" href="#top"
-          ><img src="mark.svg" alt="" width="35" height="35" /> Rishabh Pal</a
-        >
-        <nav aria-label="Main">
-          <a href="#work">Work</a><a href="#about">About</a
-          ><a class="contact" href="#contact"
-            >Contact
-            <span aria-hidden="true"
-              ><svg
-                width="16"
-                height="16"
-                viewBox="0 0 20 20"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 15 15 5M5 5h10v10" /></svg></span
-          ></a>
-        </nav>
-      </div>
-    </header>
-    <main>
-      <section class="hero" aria-label="Introduction">
-        <div class="wrap">
-          <div class="intro">
-            <div class="eyebrow">
-              <i></i> Full-stack developer &amp; data analyst
-            </div>
-            <h1>Rishabh Pal<span>.</span></h1>
-            <p>
-              I build tools for students and dashboards that make messy data
-              easier to understand.
-            </p>
-            <div class="actions">
-              <a class="button" href="#work">Explore projects <span>↓</span></a>
-              <a class="github" href="https://github.com/rishabh7565"
-                ><svg
-                  viewBox="0 0 24 24"
-                  width="20"
-                  height="20"
-                  fill="currentColor"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.17c-3.23.7-3.91-1.38-3.91-1.38-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.37.96.11-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.48.12-3.07 0 0 .98-.31 3.19 1.19a11.06 11.06 0 0 1 5.82 0c2.21-1.5 3.19-1.19 3.19-1.19.64 1.59.24 2.77.12 3.07.75.81 1.2 1.84 1.2 3.11 0 4.46-2.72 5.43-5.31 5.72.42.37.79 1.07.79 2.16v3.2c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"
-                  />
-                </svg>
-                GitHub
-                <span aria-hidden="true"
-                  ><svg
-                    width="16"
-                    height="16"
-                    viewBox="0 0 20 20"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.9"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 15 15 5M5 5h10v10" /></svg></span
-              ></a>
-            </div>
-          </div>
-          <img
-            class="layers"
-            width="510"
-            height="444"
-            src="layers.svg"
-            alt="An exploded view of an application’s interface, API and data layers"
-          />
-        </div>
-      </section>
-      <section id="work" class="wrap section">
-        <div class="workhead">
-          <h2>Selected work<span>.</span></h2>
-          <div class="filters" aria-label="Filter projects" role="group" hidden>
-            <button data-type="all" aria-pressed="true">All</button>
-            <button data-type="web" aria-pressed="false">Web apps</button>
-            <button data-type="data" aria-pressed="false">Analytics</button>
-          </div>
-        </div>
-        <div class="grid">
-          <article class="wide" data-area="web">
-            <div class="copy">
-              <div class="tag">01 &nbsp; / &nbsp; Study planner</div>
-              <h3>StudySync</h3>
-              <p>
-                What should I study first? StudySync weighs deadlines, exam
-                dates and unfinished topics, then fits focused sessions into a
-                weekly schedule.
-              </p>
-              <ul>
-                <li>React</li>
-                <li>Express</li>
-                <li>MongoDB</li>
-                <li>Node.js</li>
-              </ul>
-              <div class="links">
-                <a class="button" href="https://studysync-k3sg.onrender.com/"
-                  >Open live app
-                  <span aria-hidden="true"
-                    ><svg
-                      width="16"
-                      height="16"
-                      viewBox="0 0 20 20"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.9"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M5 15 15 5M5 5h10v10" /></svg></span
-                ></a>
-                <a class="github" href="https://github.com/rishabh7565/StudySync"
-                  >View code
-                  <span aria-hidden="true"
-                    ><svg
-                      width="16"
-                      height="16"
-                      viewBox="0 0 20 20"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.9"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M5 15 15 5M5 5h10v10" /></svg></span
-                ></a>
-              </div>
-              <small>
-                <a href="studysync/"><u>Try the demo</u></a>
-                with sample data. No sign-in needed.
-              </small>
-            </div>
-            <a
-              class="preview"
-              href="studysync/"
-              aria-label="Open the interactive StudySync demo"
-              ><img
-                src="preview.png"
-                alt="StudySync’s sample dashboard with a weekly activity chart and priority scores"
-                width="1360"
-                height="850"
-            /></a>
-          </article>
-          <article data-area="data">
-            <div
-              class="chart"
-              role="img"
-              aria-label="On-time, in-full delivery rates for five suppliers, ranging from 50.57 to 93.10 percent"
-            >
-              <div class="plot">
-                <strong>On-time, in-full</strong><span>435 orders due</span>
-                <div>Apex</div>
-                <meter value="93.10" max="100"></meter><b>93.10%</b>
-                <div>Nova</div>
-                <meter value="80.46" max="100"></meter><b>80.46%</b>
-                <div>Meridian</div>
-                <meter value="68.97" max="100"></meter><b>68.97%</b>
-                <div>Crestline</div>
-                <meter value="62.07" max="100"></meter><b>62.07%</b>
-                <div>Zenith</div>
-                <meter value="50.57" max="100"></meter><b>50.57%</b>
-              </div>
-            </div>
-            <div class="copy">
-              <div class="tag">02 &nbsp; / &nbsp; Operations analytics</div>
-              <h3>Supplier scorecard</h3>
-              <p>
-                A delivery can arrive on time and still be short. I compared
-                five suppliers by timing, fill rate and partial shipments to
-                show where orders fell short.
-              </p>
-              <ul>
-                <li>Python</li>
-                <li>Oracle SQL</li>
-                <li>Power BI</li>
-              </ul>
-              <a class="launch" href="/suppliers/">Open scorecard ↗</a>
-              <a class="out" href="https://github.com/rishabh7565/HCL-PROJECT"
-                >Explore the analysis
-                <span aria-hidden="true"
-                  ><svg
-                    width="16"
-                    height="16"
-                    viewBox="0 0 20 20"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.9"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 15 15 5M5 5h10v10" /></svg></span
-              ></a>
-            </div>
-          </article>
-          <article data-area="web">
-            <div class="tickets" aria-hidden="true">
-              <div class="ticket">
-                <div class="stub">CC</div>
-                <div>
-                  <small>CampusConnect</small><strong>Club meet</strong>
-                  <div class="barcode"></div>
-                </div>
-                <div class="serial">ADMIT ONE</div>
-              </div>
-            </div>
-            <div class="copy">
-              <div class="tag">03 &nbsp; / &nbsp; Event management</div>
-              <h3>CampusConnect</h3>
-              <p>
-                Students can find club events and register once. Organizers can
-                manage events and catch duplicate registrations by email.
-              </p>
-              <ul>
-                <li>JavaScript</li>
-                <li>Express</li>
-                <li>Node.js</li>
-              </ul>
-              <a class="launch" href="/campus/">Try sample registration ↗</a>
-              <a class="out" href="https://github.com/rishabh7565/CampusConnect"
-                >View source
-                <span aria-hidden="true"
-                  ><svg
-                    width="16"
-                    height="16"
-                    viewBox="0 0 20 20"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.9"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 15 15 5M5 5h10v10" /></svg></span
-              ></a>
-            </div>
-          </article>
-          <article data-area="data" class="compact">
-            <div class="copy">
-              <div class="tag">04 &nbsp; / &nbsp; Education analytics</div>
-              <h3>Student performance</h3>
-              <p>
-                A Streamlit dashboard for exploring how attendance and marks
-                vary by department and semester across 500 synthetic student
-                records.
-              </p>
-              <a class="launch" href="/students/">Explore student data ↗</a>
-              <a
-                class="out"
-                href="https://github.com/rishabh7565/student-performance-dashboard"
-                >View Python project
-                <span aria-hidden="true"
-                  ><svg
-                    width="16"
-                    height="16"
-                    viewBox="0 0 20 20"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.9"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 15 15 5M5 5h10v10" /></svg></span
-              ></a>
-            </div>
-            <div class="bars" aria-hidden="true">
-              <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-            </div>
-          </article>
-        </div>
-        <span id="results" class="sr" role="status"></span>
-      </section>
-      <section id="about" class="wrap section">
-        <div>
-          <div class="tag">About me</div>
-          <h2>Code, data <br />and design<span>.</span></h2>
-        </div>
-        <div class="bio">
-          <p>
-            I study computer science at ABES Engineering College and take online
-            courses at IIT Guwahati. I also work on graphics with ACES, the
-            college media club.
-          </p>
-          <p>
-            My projects start with questions I run into at college. How do I
-            catch up on a backlog? How can a club keep track of event
-            registrations? I like working through both the logic and the
-            interface.
-          </p>
-          <div class="links">
-            <a class="out" href="https://www.codechef.com/users/each_stork_74"
-              >CodeChef
-              <span aria-hidden="true"
-                ><svg
-                  width="16"
-                  height="16"
-                  viewBox="0 0 20 20"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.9"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M5 15 15 5M5 5h10v10" /></svg></span></a
-            ><a class="out" href="ajio/"
-              >Early CSS work
-              <span aria-hidden="true"
-                ><svg
-                  width="16"
-                  height="16"
-                  viewBox="0 0 20 20"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.9"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M5 15 15 5M5 5h10v10" /></svg></span
-            ></a>
-          </div>
-        </div>
-      </section>
-    </main>
-    <footer id="contact">
-      <div class="wrap">
-        <div class="eyebrow"><i></i> Get in touch</div>
-        <h2>Let’s build together<span>.</span></h2>
-        <div class="links">
-          <a class="button" href="https://www.linkedin.com/in/rishabhpal-tech/"
-            >Connect on LinkedIn
-            <span aria-hidden="true"
-              ><svg
-                width="16"
-                height="16"
-                viewBox="0 0 20 20"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 15 15 5M5 5h10v10" /></svg></span></a
-          ><a class="github" href="https://github.com/rishabh7565"
-            >GitHub
-            <span aria-hidden="true"
-              ><svg
-                width="16"
-                height="16"
-                viewBox="0 0 20 20"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 15 15 5M5 5h10v10" /></svg></span
-          ></a>
-        </div>
-        <div class="bottom">
-          <span>© 2026 Rishabh Pal</span><a href="#top">Back to top ↑</a>
-        </div>
-      </div>
-    </footer>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b0d">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Rishabh Pal — Developer, Data &amp; Design</title>
+<meta name="description" content="Rishabh Pal builds software and data systems for real problems. Explore interactive projects, source code, and the engineering behind them.">
+<meta property="og:title" content="Rishabh Pal — Systems in Motion">
+<meta property="og:description" content="Full-stack development, data analytics and interactive projects.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://rishabh7565.github.io/preview.png">
+<meta property="og:url" content="https://rishabh7565.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://rishabh7565.github.io/">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="index.css">
+<script defer src="index.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#work">Skip to projects</a>
+<div id="scroll-progress" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand" aria-label="Rishabh Pal home"><span class="brand-mark">RP<span>.</span></span><span class="brand-name">Rishabh Pal</span></a>
+    <nav class="nav" aria-label="Main navigation"><a href="#work">Work</a><a href="#atlas">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <button class="command-trigger" hidden aria-label="Open quick navigation" aria-keyshortcuts="Control+K Meta+K"><span>⌘</span> <span class="command-text">Explore</span><kbd>K</kbd></button>
+  </div>
+</header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="kicker"><span class="status-dot"></span> Full-stack developer · Data analytics</p>
+      <h1 class="hero-title" id="hero-title"><span>RISHABH</span> <span>PAL<span class="period">.</span></span></h1>
+      <p class="lead">I turn complex problems into <strong>thoughtful digital systems.</strong> From full-stack products to data stories, built to make the everyday work better.</p>
+      <div class="actions"><a class="btn btn-primary" href="#work">Explore my work <span>↘</span></a><a class="btn btn-outline" href="https://github.com/rishabh7565">GitHub <span>↗</span></a></div>
+    </div>
+    <div class="hero-visual">
+      <div class="visual-label"><span><i></i> SIGNAL CORE</span><span>INTERACTIVE / 01</span></div>
+      <canvas id="signal-canvas" aria-hidden="true"></canvas>
+      <div class="visual-footer"><span>CODE × DATA × DESIGN</span><button id="signal-motion" type="button" hidden>Pause motion <b aria-hidden="true">Ⅱ</b></button></div>
+    </div>
+    <div class="hero-bottom"><span>BASED IN INDIA</span><span>Building at the intersection of software and analytics.</span><a href="#work">SCROLL TO DISCOVER ↓</a></div>
+  </div>
+</section>
+<section id="work" class="section wrap">
+  <div class="section-head" data-reveal>
+    <div><p class="kicker">01 / Selected work</p><h2 class="section-title">Real problems.<br> <em>Real builds.</em></h2></div>
+    <p>Explore the products, their working demos, and the code behind each one.</p>
+  </div>
+  <div class="filters" role="group" aria-label="Filter projects" hidden><button type="button" data-filter="all" aria-pressed="true">All projects</button><button type="button" data-filter="web" aria-pressed="false">Full-stack</button><button type="button" data-filter="data" aria-pressed="false">Data &amp; analytics</button></div>
+  <div class="project-grid">
+    <article class="project-card featured" data-area="web" id="studysync-project" data-reveal>
+      <a href="studysync/" class="project-media media-study" aria-label="Open StudySync interactive demo">
+        <div class="media-top"><span><i></i> PRODUCT DEMO</span><span>↗</span></div>
+        <div class="browser-frame"><div class="browser-top"><i></i><i></i><i></i><span>StudySync / dashboard</span></div><img src="preview.png" alt="StudySync sample dashboard with weekly activity and priority scores" width="1360" height="850" loading="lazy"></div>
+      </a>
+      <div class="project-copy"><p class="kicker">01 / Study planner</p><h3>StudySync</h3><p>A smarter answer to “what should I study first?” Prioritize deadlines, exams and unfinished topics, then turn them into a focused weekly schedule.</p><ul class="tags"><li>React</li><li>Express</li><li>MongoDB</li><li>Node.js</li></ul><div class="project-links"><a class="btn btn-primary" href="studysync/">Try interactive demo ↗</a><a href="https://studysync-k3sg.onrender.com/">Live app ↗</a><a href="https://github.com/rishabh7565/StudySync" aria-label="View StudySync source code">Source ↗</a></div><details><summary>Behind the build</summary><p>The planning experience connects a deadline-driven prioritization logic with a weekly view, giving students a single place to organize their workload. Try it using sample data without signing in.</p></details></div>
+    </article>
+    <article class="project-card" data-area="data" id="supplier-project" data-reveal>
+      <a class="project-media media-supplier" href="suppliers/" aria-label="Open supplier scorecard demo"><div class="media-top"><span><i></i> ANALYTICS / SCORECARD PREVIEW</span><span>↗</span></div><div class="plot"><div class="metric"><strong>435</strong><span>ORDERS DUE</span></div><p>On-time, in-full delivery</p><div class="plot-row"><span>Apex</span><meter min="0" max="100" value="93.10" aria-label="Apex on-time, in-full delivery rate"></meter><b>93.10%</b></div><div class="plot-row"><span>Nova</span><meter max="100" value="80.46" aria-label="Nova on-time, in-full delivery rate"></meter><b>80.46%</b></div><div class="plot-row"><span>Meridian</span><meter max="100" value="68.97" aria-label="Meridian on-time, in-full delivery rate"></meter><b>68.97%</b></div><div class="plot-row"><span>Crestline</span><meter max="100" value="62.07" aria-label="Crestline on-time, in-full delivery rate"></meter><b>62.07%</b></div><div class="plot-row"><span>Zenith</span><meter max="100" value="50.57" aria-label="Zenith on-time, in-full delivery rate"></meter><b>50.57%</b></div></div></a>
+      <div class="project-copy"><p class="kicker">02 / Operations analytics</p><h3>Supplier scorecard</h3><p>Make delivery performance visible by comparing on-time, in-full orders and partial shipments across five suppliers.</p><ul class="tags"><li>Python</li><li>Oracle SQL</li><li>Power BI</li></ul><div class="project-links"><a class="btn btn-primary" href="suppliers/">Explore scorecard ↗</a><a href="https://github.com/rishabh7565/HCL-PROJECT" aria-label="View Supplier scorecard source code">Source ↗</a></div><details><summary>Behind the build</summary><p>Delivery timing alone doesn't tell the whole story. This analysis separates timing and fill rates to expose where orders fall short.</p></details></div>
+    </article>
+    <article class="project-card" data-area="web" id="campus-project" data-reveal>
+      <a class="project-media media-campus" href="campus/" aria-label="Try CampusConnect sample registration"><div class="media-top"><span><i></i> PRODUCT / EVENT SYSTEM</span><span>↗</span></div><div class="ticket"><div class="ticket-main"><span>CAMPUSCONNECT / ENTRY PASS</span><strong>Club<br>meet.</strong><div class="barcode" aria-hidden="true"></div></div><div class="ticket-stub"><span>CC</span><small>ADMIT<br>ONE</small></div></div></a>
+      <div class="project-copy"><p class="kicker">03 / Event management</p><h3>CampusConnect</h3><p>Help students discover events and register once, while organizers manage registrations and catch duplicate emails.</p><ul class="tags"><li>JavaScript</li><li>Express</li><li>Node.js</li></ul><div class="project-links"><a class="btn btn-primary" href="campus/">Try registration ↗</a><a href="https://github.com/rishabh7565/CampusConnect" aria-label="View CampusConnect source code">Source ↗</a></div><details><summary>Behind the build</summary><p>The demo models how an event registration can be checked for duplicates before being accepted, making event management more dependable.</p></details></div>
+    </article>
+    <article class="project-card featured student-feature" data-area="data" id="student-project" data-reveal>
+      <a class="project-media media-student" href="students/" aria-label="Explore the student performance demo"><div class="media-top"><span><i></i> DATA EXPLORATION</span><span>↗</span></div><div class="student-display"><div><strong>500</strong><p>SYNTHETIC RECORDS</p></div><div class="mini-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>Attendance × performance · illustrative</p></div></a>
+      <div class="project-copy"><p class="kicker">04 / Education analytics</p><h3>Student performance</h3><p>See how attendance and marks vary across departments and semesters using a Streamlit dashboard built on 500 synthetic student records.</p><ul class="tags"><li>Python</li><li>Streamlit</li><li>Data analysis</li></ul><div class="project-links"><a class="btn btn-primary" href="students/">Explore student data ↗</a><a href="https://github.com/rishabh7565/student-performance-dashboard" aria-label="View Student performance source code">Source ↗</a></div><details><summary>Behind the build</summary><p>An interactive view makes it easier to explore relationships between attendance and performance, while the synthetic dataset avoids exposing real student information.</p></details></div>
+    </article>
+  </div><p id="results" class="sr" role="status" aria-live="polite"></p>
+</section>
+<section id="atlas" class="section atlas">
+  <div class="wrap"><div class="section-head" data-reveal><div><p class="kicker">02 / Capability atlas</p><h2 class="section-title">From idea<br><em>to system.</em></h2></div><p>Explore the disciplines I work across and see where they appear in my projects.</p></div>
+  <div class="atlas-grid">
+    <a href="#work" class="skill-card" data-skill="web"><span class="skill-icon" aria-hidden="true">⌘</span><h3>Full-stack</h3><p>React · Node.js · Express · MongoDB</p><span class="skill-link">Explore web projects ↗</span></a>
+    <a href="#work" class="skill-card" data-skill="data"><span class="skill-icon" aria-hidden="true">⌗</span><h3>Data systems</h3><p>Python · SQL · Power BI · Streamlit</p><span class="skill-link">Explore analytics ↗</span></a>
+    <a href="#work" class="skill-card" data-skill="all"><span class="skill-icon" aria-hidden="true">✳</span><h3>Product design</h3><p>Interfaces · Visualization · Graphic design</p><span class="skill-link">Explore all work ↗</span></a>
+  </div></div>
+</section>
+<section id="about" class="section wrap">
+  <div class="about-grid" data-reveal><div><p class="kicker">03 / About</p><h2 class="section-title">A curiosity<br><em>for building.</em></h2><p class="lead">I like to work through both the logic and the interface, starting with problems I encounter in everyday life.</p></div>
+  <div class="timeline"><div><span class="timeline-dot"></span><p class="kicker">Computer science</p><h3>ABES Engineering College</h3><p>Learning software engineering and building practical applications.</p></div><div><span class="timeline-dot"></span><p class="kicker">Data science &amp; AI</p><h3>IIT Guwahati</h3><p>Studying data science and artificial intelligence through online coursework.</p></div><div><span class="timeline-dot"></span><p class="kicker">Creative practice</p><h3>ACES</h3><p>Contributing to graphics and visual communication at college.</p></div></div></div>
+  <div class="about-links"><a href="https://www.codechef.com/users/each_stork_74">Competitive programming ↗</a><a href="ajio/">Early CSS work ↗</a></div>
+</section>
+</main>
+<footer id="contact" class="contact">
+  <div class="wrap"><p class="kicker"><span class="status-dot"></span> 04 / Let's connect</p><h2>Let’s build<br><em>something.</em></h2><p>Interested in software, data, or a creative collaboration? I'd love to connect.</p><div class="actions"><a class="btn btn-primary" href="https://www.linkedin.com/in/rishabhpal-tech/">LinkedIn ↗</a><a class="btn btn-outline" href="https://github.com/rishabh7565">GitHub ↗</a></div><div class="footer-bottom"><span>© 2026 Rishabh Pal</span><a href="#top">Back to top ↑</a></div></div>
+</footer>
+<dialog id="command-dialog" aria-labelledby="command-title"><div class="dialog-head"><h2 id="command-title">Jump to anything</h2><button data-close aria-label="Close quick navigation">×</button></div><label for="command-search" class="sr">Search navigation</label><input id="command-search" type="search" placeholder="Find a project or section…" autocomplete="off"><nav class="command-list" aria-label="Quick navigation"><a href="#work">Selected work <span>↘</span></a><a href="#studysync-project">StudySync <span>↘</span></a><a href="#supplier-project">Supplier scorecard <span>↘</span></a><a href="#campus-project">CampusConnect <span>↘</span></a><a href="#student-project">Student performance <span>↘</span></a><a href="#atlas">Capability atlas <span>↘</span></a><a href="#about">About <span>↘</span></a><a href="#contact">Contact <span>↘</span></a><a href="https://github.com/rishabh7565">GitHub <span>↗</span></a><a href="https://www.linkedin.com/in/rishabhpal-tech/">LinkedIn <span>↗</span></a></nav></dialog>
+</body>
 </html>
