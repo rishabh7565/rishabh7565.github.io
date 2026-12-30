@@ -194,7 +194,7 @@
     let clientX = 0;
     let clientY = 0;
     element.addEventListener('pointermove', event => {
-      if (!finePointer.matches || motion.matches || event.pointerType === 'touch') return;
+      if (!finePointer.matches || motion.matches || event.pointerType === 'touch' || document.documentElement.classList.contains('interaction-active')) return;
       clientX = event.clientX;
       clientY = event.clientY;
       if (frame) return;

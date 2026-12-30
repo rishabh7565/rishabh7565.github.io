@@ -510,3 +510,43 @@ body{background:radial-gradient(ellipse at 82% 8%,#181d43 0,transparent 29%),#07
  @keyframes observatory-arrive{from{opacity:.5;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
  @keyframes observatory-core-in{from{opacity:.68;transform:translateY(14px) scale(.975)}to{opacity:1;transform:none}}
 }
+
+/* V4 — deep space visual system; idle-only decorative movement */
+:root{--bg:#060813;--surface:#101829;--ink:#f5f6ff;--accent:#91f8ff;--accent-rgb:145,248,255;--line:#344462}
+body{background:radial-gradient(ellipse at 83% 8%,#20194c 0,transparent 30%),radial-gradient(ellipse at 7% 39%,#111e37 0,transparent 27%),#060813}
+.hero{position:relative;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(115deg,transparent 48%,#7384ec0a 49%,transparent 50%),repeating-linear-gradient(90deg,transparent 0 79px,#7fbae408 80px 81px),repeating-linear-gradient(0deg,transparent 0 79px,#7fbae408 80px 81px);mask-image:linear-gradient(90deg,transparent 5%,#000 65%,transparent);pointer-events:none}
+.hero-title>span:first-child{color:#f5f6ff;text-shadow:0 5px 35px #9facff16}.hero-title>span+span{background:linear-gradient(100deg,#a8fff7 0%,#7db7ff 43%,#d5a8ff 95%);background-clip:text;-webkit-background-clip:text}
+.hero-visual{border-radius:20px;background:radial-gradient(ellipse at 50% 45%,#27214e 0%,#131c38 34%,#091020 69%,#080c19 100%);border:1px solid #53669a;box-shadow:0 32px 90px #0008,0 0 40px #7563f726,inset 0 0 40px #5285f519}
+.hero-visual:before{display:block;content:"";position:absolute;inset:0;z-index:-1;border:0;border-radius:inherit;background:repeating-linear-gradient(0deg,#99d4ff06 0px,#99d4ff06 1px,transparent 1px,transparent 37px),repeating-linear-gradient(90deg,#99d4ff06 0px,#99d4ff06 1px,transparent 1px,transparent 37px);mask-image:radial-gradient(ellipse at center,#000 20%,transparent 78%);pointer-events:none}
+.hero-visual:after{display:block;content:"";position:absolute;inset:0;z-index:0;border:0;border-radius:inherit;background:radial-gradient(ellipse at 30% 0%,#65eaff20,transparent 44%),radial-gradient(ellipse at 90% 100%,#a98bff25,transparent 40%);pointer-events:none}
+.hero-visual .visual-label{padding:1.15rem 1.2rem;color:#d8ebff}
+.core-stage{inset:43px 0 78px}
+.core-modes{bottom:42px;background:#080c1ac4;border-color:#496086;box-shadow:0 5px 25px #090b1d88;z-index:7}
+.core-modes button{padding:.42rem .85rem;font-size:.73rem}
+.core-modes button[aria-pressed=true]{background:linear-gradient(135deg,#a7fff5,#8fb3ff);color:#09223a;box-shadow:0 0 16px #a5ecff48}
+.hero-visual .visual-footer{padding:.7rem 1.25rem .9rem;pointer-events:none;font-size:.62rem}
+.core-mode-note{text-transform:uppercase;letter-spacing:.05em;color:#a8cdf2;text-align:right}
+.project-card{background:linear-gradient(150deg,#151e36,#0b0f20 70%);border-radius:17px;border-color:#304665;box-shadow:0 12px 40px #0002;isolation:isolate}
+.project-card:before{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;z-index:2;opacity:0;background:radial-gradient(ellipse at var(--mx,50%) var(--my,50%),#9cfaff15,transparent 60%);transition:opacity .25s}
+.project-card:hover:before{opacity:1}
+.project-media{border-bottom:1px solid #58708950}
+.project-copy .kicker{letter-spacing:.145em;color:#9ddcff}
+.project-links .btn-primary{background:linear-gradient(115deg,#a0fff5,#9edaff);color:#102137;border-color:transparent}
+.lab-section{position:relative;background:radial-gradient(ellipse at 20% 65%,#1a2450,transparent 64%),radial-gradient(ellipse at 90% 15%,#271b47,transparent 50%),#090e1b}
+.github-panel,.terminal{box-shadow:0 20px 70px #0004,inset 0 0 35px #6287d407;border-color:#455879}
+.terminal-head{background:linear-gradient(100deg,#18213c,#20203c)}
+.contact{background:radial-gradient(ellipse at 72% 65%,#29304d,transparent 55%),#080c19}
+@media(prefers-reduced-motion:no-preference){
+ .hero-visual:after{animation:field-drift 7s ease-in-out infinite alternate}
+ @keyframes field-drift{from{opacity:.45}to{opacity:1}}
+ .project-card[data-reveal].is-visible{animation:editorial-in .65s var(--ease) both}
+ .interaction-active .hero-visual,.interaction-active .hero-visual:after,.interaction-active .hero-copy *,.interaction-active [data-reveal].is-visible{animation-play-state:paused!important}
+ .interaction-active .project-media *,.interaction-active .project-card:before{transition-duration:0s!important}
+ .interaction-active .project-card:hover:before{opacity:0}
+}
+@media(max-width:760px){.hero-visual .visual-footer{padding:.65rem .8rem .8rem;display:flex;flex-wrap:nowrap;gap:.3rem;font-size:.53rem}.hero-visual .visual-label{font-size:.58rem;padding:.85rem}.core-stage{inset:36px 0 76px}.core-modes{bottom:42px}.core-modes button{padding:.38rem .68rem;font-size:.66rem}.core-mode-note{max-width:48%}}
+@media(max-width:380px){.core-stage{bottom:78px}.hero-visual .visual-footer{font-size:.48rem}.core-modes button{padding:.36rem .57rem}}
+@media(hover:hover) and (pointer:fine){.interaction-active .project-media:hover .browser-frame,.interaction-active .project-media:hover .plot,.interaction-active .project-media:hover .ticket,.interaction-active .project-media:hover .student-display{transform:none}}
+
+.interaction-active.is-reveal-ready .reveal:not(.is-visible){opacity:1;transform:none;transition:none}

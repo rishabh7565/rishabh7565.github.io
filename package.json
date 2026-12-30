@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "build": "esbuild core-webgl.src.js --bundle --minify --format=esm --outfile=core-webgl.v3.js"
+    "build": "esbuild core-webgl.src.js --bundle --minify --format=esm --outfile=core-webgl.v4.js"
   },
   "keywords": [],
   "author": "",
