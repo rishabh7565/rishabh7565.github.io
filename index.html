@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090b0d">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src https://api.github.com; font-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Rishabh Pal — Developer, Data &amp; Design</title>
 <meta name="description" content="Rishabh Pal builds software and data systems for real problems. Explore interactive projects, source code, and the engineering behind them.">
-<meta property="og:title" content="Rishabh Pal — Systems in Motion">
+<meta property="og:title" content="Rishabh Pal — Systems in Motion — Interactive Lab">
 <meta property="og:description" content="Full-stack development, data analytics and interactive projects.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://rishabh7565.github.io/preview.png">
@@ -17,8 +17,10 @@
 <link rel="canonical" href="https://rishabh7565.github.io/">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="index.css">
-<script defer src="index.js"></script>
+<link rel="stylesheet" href="index.css?v=3.1">
+<script defer src="index.js?v=3.1"></script>
+<script type="module" src="signal.v3.js"></script>
+<script defer src="experience.v3.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#work">Skip to projects</a>
@@ -26,7 +28,7 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <a href="#top" class="brand" aria-label="Rishabh Pal home"><span class="brand-mark">RP<span>.</span></span><span class="brand-name">Rishabh Pal</span></a>
-    <nav class="nav" aria-label="Main navigation"><a href="#work">Work</a><a href="#atlas">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <nav class="nav" aria-label="Main navigation"><a href="#work">Work</a><a href="#atlas">Skills</a><a href="#lab">Lab</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
     <button class="command-trigger" hidden aria-label="Open quick navigation" aria-keyshortcuts="Control+K Meta+K"><span>⌘</span> <span class="command-text">Explore</span><kbd>K</kbd></button>
   </div>
 </header>
@@ -34,15 +36,19 @@
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap hero-inner">
     <div class="hero-copy">
-      <p class="kicker"><span class="status-dot"></span> Full-stack developer · Data analytics</p>
-      <h1 class="hero-title" id="hero-title"><span>RISHABH</span> <span>PAL<span class="period">.</span></span></h1>
+      <p class="kicker"><span class="status-dot"></span> Full-stack developer / data &amp; AI</p>
+      <h1 class="hero-title" id="hero-title"><span>RISHABH</span> <span>PAL<span class="period">.</span></span></h1><p class="hero-subtitle">Engineering ideas into reality.</p>
       <p class="lead">I turn complex problems into <strong>thoughtful digital systems.</strong> From full-stack products to data stories, built to make the everyday work better.</p>
       <div class="actions"><a class="btn btn-primary" href="#work">Explore my work <span>↘</span></a><a class="btn btn-outline" href="https://github.com/rishabh7565">GitHub <span>↗</span></a></div>
     </div>
     <div class="hero-visual">
-      <div class="visual-label"><span><i></i> SIGNAL CORE</span><span>INTERACTIVE / 01</span></div>
-      <canvas id="signal-canvas" aria-hidden="true"></canvas>
-      <div class="visual-footer"><span>CODE × DATA × DESIGN</span><button id="signal-motion" type="button" hidden>Pause motion <b aria-hidden="true">Ⅱ</b></button></div>
+      <div class="visual-label"><span><i></i> SIGNAL CORE 3.0</span><span id="renderer-status" role="status">STATIC PREVIEW</span></div>
+      <div class="core-stage" id="core-stage" aria-label="Interactive three-dimensional Signal Core; drag to rotate" tabindex="0">
+        <div class="core-static" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+        <canvas id="signal-canvas" aria-hidden="true"></canvas><canvas id="signal-webgl" aria-hidden="true" hidden></canvas>
+      </div>
+      <div class="core-modes" role="group" aria-label="Select core geometry" hidden><button data-mode="orbit" aria-pressed="true">Orbit</button><button data-mode="helix" aria-pressed="false">Helix</button><button data-mode="burst" aria-pressed="false">Pulse</button></div>
+      <div class="visual-footer"><span id="core-hint">Drag / arrow keys to rotate</span><div class="core-controls" hidden><button id="signal-reset" type="button">Reset</button><button id="signal-motion" type="button">Play motion ▶</button></div></div>
     </div>
     <div class="hero-bottom"><span>BASED IN INDIA</span><span>Building at the intersection of software and analytics.</span><a href="#work">SCROLL TO DISCOVER ↓</a></div>
   </div>
@@ -83,6 +89,10 @@
     <a href="#work" class="skill-card" data-skill="all"><span class="skill-icon" aria-hidden="true">✳</span><h3>Product design</h3><p>Interfaces · Visualization · Graphic design</p><span class="skill-link">Explore all work ↗</span></a>
   </div></div>
 </section>
+<section id="lab" class="section lab-section"><div class="wrap">
+<div class="section-head"><div><p class="kicker">Interactive lab</p><h2 class="section-title">Explore the<br><em>source.</em></h2></div><p>Run a command to explore my portfolio, or see the latest public data from GitHub.</p></div>
+<div class="lab-grid"><div class="terminal" aria-label="Developer terminal"><div class="terminal-head"><span class="terminal-dots" aria-hidden="true">● ● ●</span><span>rishabh@portfolio:~</span><button id="terminal-clear" type="button" hidden>Clear</button></div><div id="terminal-output" role="log" aria-live="polite" tabindex="0"><p>Welcome to Rishabh's interactive shell.</p><p>Try <strong>help</strong> to start. This is a safe portfolio simulator, not a system shell.</p></div><form id="terminal-form" hidden><label for="terminal-input">❯</label><input id="terminal-input" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Type a command…" aria-label="Terminal command"><button type="submit">Run ↵</button></form><div class="terminal-presets" hidden><button data-cmd="help">help</button><button data-cmd="projects">projects</button><button data-cmd="skills">skills</button><button data-cmd="github">github</button><button data-cmd="contact">contact</button></div></div>
+<div class="github-panel"><div class="github-panel-head"><span class="kicker">GitHub / public activity</span><a href="https://github.com/rishabh7565">Profile ↗</a></div><h3>Open-source pulse</h3><div class="github-metrics"><div><strong id="gh-repos">—</strong><span>Public repositories</span></div><div><strong id="gh-followers">—</strong><span>Followers</span></div></div><div id="gh-recent"><p>Browse repositories on GitHub.</p></div><p id="gh-status" role="status">Public API data loads when JavaScript is available.</p><button id="gh-refresh" type="button" hidden>Refresh data ↻</button></div></div></div></section>
 <section id="about" class="section wrap">
   <div class="about-grid" data-reveal><div><p class="kicker">03 / About</p><h2 class="section-title">A curiosity<br><em>for building.</em></h2><p class="lead">I like to work through both the logic and the interface, starting with problems I encounter in everyday life.</p></div>
   <div class="timeline"><div><span class="timeline-dot"></span><p class="kicker">Computer science</p><h3>ABES Engineering College</h3><p>Learning software engineering and building practical applications.</p></div><div><span class="timeline-dot"></span><p class="kicker">Data science &amp; AI</p><h3>IIT Guwahati</h3><p>Studying data science and artificial intelligence through online coursework.</p></div><div><span class="timeline-dot"></span><p class="kicker">Creative practice</p><h3>ACES</h3><p>Contributing to graphics and visual communication at college.</p></div></div></div>
@@ -92,6 +102,6 @@
 <footer id="contact" class="contact">
   <div class="wrap"><p class="kicker"><span class="status-dot"></span> 04 / Let's connect</p><h2>Let’s build<br><em>something.</em></h2><p>Interested in software, data, or a creative collaboration? I'd love to connect.</p><div class="actions"><a class="btn btn-primary" href="https://www.linkedin.com/in/rishabhpal-tech/">LinkedIn ↗</a><a class="btn btn-outline" href="https://github.com/rishabh7565">GitHub ↗</a></div><div class="footer-bottom"><span>© 2026 Rishabh Pal</span><a href="#top">Back to top ↑</a></div></div>
 </footer>
-<dialog id="command-dialog" aria-labelledby="command-title"><div class="dialog-head"><h2 id="command-title">Jump to anything</h2><button data-close aria-label="Close quick navigation">×</button></div><label for="command-search" class="sr">Search navigation</label><input id="command-search" type="search" placeholder="Find a project or section…" autocomplete="off"><nav class="command-list" aria-label="Quick navigation"><a href="#work">Selected work <span>↘</span></a><a href="#studysync-project">StudySync <span>↘</span></a><a href="#supplier-project">Supplier scorecard <span>↘</span></a><a href="#campus-project">CampusConnect <span>↘</span></a><a href="#student-project">Student performance <span>↘</span></a><a href="#atlas">Capability atlas <span>↘</span></a><a href="#about">About <span>↘</span></a><a href="#contact">Contact <span>↘</span></a><a href="https://github.com/rishabh7565">GitHub <span>↗</span></a><a href="https://www.linkedin.com/in/rishabhpal-tech/">LinkedIn <span>↗</span></a></nav></dialog>
+<dialog id="command-dialog" aria-labelledby="command-title"><div class="dialog-head"><h2 id="command-title">Jump to anything</h2><button data-close aria-label="Close quick navigation">×</button></div><label for="command-search" class="sr">Search navigation</label><input id="command-search" type="search" placeholder="Find a project or section…" autocomplete="off"><nav class="command-list" aria-label="Quick navigation"><a href="#work">Selected work <span>↘</span></a><a href="#studysync-project">StudySync <span>↘</span></a><a href="#supplier-project">Supplier scorecard <span>↘</span></a><a href="#campus-project">CampusConnect <span>↘</span></a><a href="#student-project">Student performance <span>↘</span></a><a href="#atlas">Capability atlas <span>↘</span></a><a href="#lab">Interactive lab <span>↘</span></a><a href="#about">About <span>↘</span></a><a href="#contact">Contact <span>↘</span></a><a href="https://github.com/rishabh7565">GitHub <span>↗</span></a><a href="https://www.linkedin.com/in/rishabhpal-tech/">LinkedIn <span>↗</span></a></nav></dialog>
 </body>
 </html>
