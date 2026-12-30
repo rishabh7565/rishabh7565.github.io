@@ -1,6 +1,6 @@
 const stage=document.querySelector('#core-stage'),canvas=document.querySelector('#signal-canvas'),webgl=document.querySelector('#signal-webgl'),status=document.querySelector('#renderer-status'),modes=document.querySelector('.core-modes'),note=document.querySelector('#core-mode-note');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-let mode='orbit',time=0,last=0,frame=0,visible=true,angleX=0,angleY=0,drag=null,engine=null,width=1,height=1,ratio=1,ctx=null,busy=window.portfolioIsInteracting?.()||false;
+let mode='orbit',time=0,last=0,frame=0,visible=true,angleX=0,angleY=0,engine=null,width=1,height=1,ratio=1,ctx=null;
 try{ctx=canvas.getContext('2d')}catch{}
 const TAU=Math.PI*2;
 function hyperPoints(t){let a=t*.65,b=t*.43,c=t*.3;return Array.from({length:16},(_,i)=>{let x=i&1?1:-1,y=i&2?1:-1,z=i&4?1:-1,w=i&8?1:-1;let X=x*Math.cos(a)-w*Math.sin(a),W=x*Math.sin(a)+w*Math.cos(a);let Y=y*Math.cos(b)-W*Math.sin(b),WW=y*Math.sin(b)+W*Math.cos(b);let Z=z*Math.cos(c)-WW*Math.sin(c),W3=z*Math.sin(c)+WW*Math.cos(c),d=2.7/(4-W3);return [X*d,Y*d,Z*d]})}
@@ -15,21 +15,25 @@ function fallback(){if(!ctx)return;ctx.setTransform(ratio,0,0,ratio,0,0);ctx.cle
 function dropEngine(){if(engine){try{engine.dispose()}catch{}engine=null}webgl.hidden=true;canvas.hidden=!ctx;status.textContent=ctx?'CANVAS FALLBACK':'STATIC PREVIEW'}
 function draw(){if(engine){try{engine.draw(time,angleX,angleY,mode)}catch{dropEngine();fallback()}}else fallback();stage.dataset.frame=String((Number(stage.dataset.frame)||0)+1);stage.classList.toggle('core-rendered',Boolean(engine||ctx))}
 function resize(){const r=stage.getBoundingClientRect();width=Math.max(1,Math.round(r.width));height=Math.max(1,Math.round(r.height));ratio=Math.min(devicePixelRatio||1,1.5);canvas.width=width*ratio;canvas.height=height*ratio;if(engine)try{engine.resize(width,height,ratio)}catch{dropEngine()}draw()}
-function allowed(){return !busy&&!reduced.matches&&!drag&&visible&&!document.hidden}
-function tick(now){frame=0;if(!allowed())return;time+=last?Math.min(.075,(now-last)/1000):0;last=now;draw();frame=requestAnimationFrame(tick)}
-function sync(){if(frame)cancelAnimationFrame(frame);frame=0;last=0;stage.dataset.motion=allowed()?'playing':'idle-paused';stage.dataset.motionReason=reduced.matches?'reduced-motion':document.hidden?'hidden':!visible?'offscreen':drag?'dragging':busy?'interaction':'idle';if(allowed())frame=requestAnimationFrame(tick)}
+// The core is explicitly an autoplay experience. Reduced-motion keeps this
+// one model gently moving, while the site's decorative animations remain reduced.
+function allowed(){return !window.portfolioIsInteracting?.()&&visible&&!document.hidden}
+function tick(now){
+ frame=0;if(!allowed()){last=0;return}
+ const gentle=reduced.matches,interval=gentle?1000/24:1000/60;
+ if(!last||now-last>=interval-.5){time+=last?Math.min(.075,(now-last)/1000)*(gentle?.35:1):0;last=now;draw()}
+ frame=requestAnimationFrame(tick);
+}
+function sync(){
+ const play=allowed();
+ stage.dataset.motion=play?'playing':'idle-paused';
+ stage.dataset.motionReason=document.hidden?'hidden':!visible?'offscreen':!play?'interaction':reduced.matches?'gentle-auto':'idle';
+ if(!play){if(frame)cancelAnimationFrame(frame);frame=0;last=0;return}
+ if(!frame){last=0;frame=requestAnimationFrame(tick)}
+}
 if(ctx){canvas.hidden=false;status.textContent='CANVAS FALLBACK'}else canvas.hidden=true;
 modes.hidden=false;const labels={orbit:'Orbital lattice',helix:'Spatial helix',burst:'Energy pulse',tesseract:'4D hypercube projection'};for(const btn of modes.querySelectorAll('button'))btn.addEventListener('click',()=>{mode=btn.dataset.mode;for(const b of modes.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b===btn));note.textContent=labels[mode];draw()});
-function endDrag(e){if(!drag||(e?.pointerId!==undefined&&e.pointerId!==drag.id))return;drag=null;stage.classList.remove('dragging');sync()}
-stage.addEventListener('pointerdown',e=>{if(drag||e.button!==0)return;drag={id:e.pointerId,x:e.clientX,y:e.clientY};try{stage.setPointerCapture?.(e.pointerId)}catch{}stage.classList.add('dragging');sync()});
-window.addEventListener('pointermove',e=>{if(drag&&e.pointerId===drag.id&&e.pointerType!=='touch'&&e.buttons===0)endDrag(e)},{passive:true,capture:true});
-stage.addEventListener('pointermove',e=>{if(drag&&e.pointerId===drag.id){angleX+=(e.clientX-drag.x)*.008;angleY=Math.max(-1.1,Math.min(1.1,angleY+(e.clientY-drag.y)*.008));drag.x=e.clientX;drag.y=e.clientY;draw()}});
-for(const event of ['pointerup','pointercancel','lostpointercapture'])window.addEventListener(event,endDrag,{capture:true});
-window.addEventListener('pointerout',e=>{if(!e.relatedTarget&&e.pointerType!=='touch')endDrag(e)},{capture:true});
-for(const event of ['blur','focus','pageshow'])window.addEventListener(event,()=>endDrag());
-document.addEventListener('visibilitychange',()=>endDrag());
-stage.addEventListener('keydown',e=>{const moves={ArrowLeft:[-.2,0],ArrowRight:[.2,0],ArrowUp:[0,-.2],ArrowDown:[0,.2]};if(moves[e.key]){e.preventDefault();angleX+=moves[e.key][0];angleY=Math.max(-1.1,Math.min(1.1,angleY+moves[e.key][1]));draw()}});
-window.addEventListener('portfolio-idle-change',e=>{busy=e.detail.active;sync()});if(reduced.addEventListener)reduced.addEventListener('change',sync);else reduced.addListener?.(sync);if('ResizeObserver' in window)new ResizeObserver(resize).observe(stage);else window.addEventListener('resize',resize);
+window.addEventListener('portfolio-idle-change',sync);if(reduced.addEventListener)reduced.addEventListener('change',sync);else reduced.addListener?.(sync);if('ResizeObserver' in window)new ResizeObserver(resize).observe(stage);else window.addEventListener('resize',resize);
 if('IntersectionObserver' in window)new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync()}).observe(stage);
-document.addEventListener('visibilitychange',sync);webgl.addEventListener('webglcontextlost',e=>{e.preventDefault();dropEngine();draw()});resize();sync();
+document.addEventListener('visibilitychange',sync);window.addEventListener('pageshow',sync);window.addEventListener('focus',sync);webgl.addEventListener('webglcontextlost',e=>{e.preventDefault();dropEngine();draw()});resize();sync();
 if(window.WebGL2RenderingContext){let probe=document.createElement('canvas'),gl=null;try{gl=probe.getContext('webgl2')}catch{}if(gl){gl.getExtension('WEBGL_lose_context')?.loseContext();import('./core-webgl.v4.js').then(({createCore})=>{try{engine=createCore(webgl);webgl.hidden=false;canvas.hidden=true;status.textContent='WEBGL · THREE.JS';resize();sync()}catch{dropEngine();draw()}}).catch(()=>{dropEngine();draw()})}}
